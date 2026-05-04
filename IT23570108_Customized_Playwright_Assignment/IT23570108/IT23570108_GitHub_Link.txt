@@ -1,4 +1,4 @@
 Student ID: IT23570108
 Name: A.G.T.N Wijesinghe
 
-GitHub Repository Link: Paste your public GitHub repository link here after uploading the project.
+GitHub Repository Link: https://github.com/Thiruni2002/IT23570108.git
